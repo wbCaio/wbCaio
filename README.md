@@ -20,5 +20,6 @@ Español (nativo) · English · Português
 
 ## Projects · Proyectos
 
+- [fx-event-guard](https://github.com/wbCaio/fx-event-guard): tiny server-side rate limiter for FiveM net events (experimental).
 - [gtaoautoappsv2](https://github.com/wbCaio/gtaoautoappsv2): updated version of an existing AutoHotkey v2 script.
 - More FiveM resources and tools will be published here as they are ready. / Iré publicando aquí recursos y herramientas de FiveM cuando estén listos.
