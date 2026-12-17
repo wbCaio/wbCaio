@@ -7,7 +7,7 @@ Desarrollador de servidores FiveM y gestor de comunidades de roleplay. Estudiant
 
 - Build and run FiveM servers: Qbox + ox, MariaDB, txAdmin, custom resources in Lua.
 - Discord bots in Node.js for community tooling.
-- Community management: part of the admin team of RealRP (Santa Group) since its launch, helping stabilize it at ~400 players/day; previously owner of one of the largest roleplay communities.
+- Community management for large FiveM / GTA RP communities (servers with ~400 players/day); previously owner of one of the largest roleplay communities.
 - Studying CFGM Sistemas Microinformáticos y Redes (iLERNA) and a web development course.
 
 ## Currently learning · Aprendiendo
